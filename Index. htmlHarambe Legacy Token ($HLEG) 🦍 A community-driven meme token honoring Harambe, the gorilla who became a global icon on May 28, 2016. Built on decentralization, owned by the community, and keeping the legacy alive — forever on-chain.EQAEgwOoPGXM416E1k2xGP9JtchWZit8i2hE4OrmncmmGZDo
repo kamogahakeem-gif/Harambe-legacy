@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Harambe Legacy (HLEG)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      background: linear-gradient(135deg,#1a1a1a,#3a3a3a);
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      font-size: 42px;
+      color: gold;
+    }
+    .box {
+      background: rgba(255,255,255,0.1);
+      padding: 25px;
+      border-radius: 12px;
+      margin-top: 25px;
+    }
+    button {
+      padding: 12px 25px;
+      background: gold;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🦍 Harambe Legacy</h1>
+  <h3>Ticker: HLEG</h3>
+
+  <div class="box">
+    <p>
+      Harambe Legacy (HLEG) is a tribute meme token built to honor the legend.
+      A symbol of unity, internet culture, and long-term community strength.
+      The legacy continues on-chain.
+    </p>
+
+    <p><b>Contract Address:</b></p>
+    <p id="contract">PASTE_CONTRACT_ADDRESS_HERE</p>
+
+    <button onclick="copyContract()">Copy Contract</button>
+  </div>
+
+  <p style="margin-top:40px;font-size:12px;">
+    This is a community-driven meme token. Crypto involves risk.
+  </p>
+
+  <script>
+    function copyContract() {
+      var text = document.getElementById("contract").innerText;
+      navigator.clipboard.writeText(text);
+      alert("Contract copied!");
+    }
+  </script>
+
+</body>
+</html>
